@@ -1,6 +1,6 @@
 # Description
 
-Custom input event type for a [single finger tap](https://github.com/Federico-Ciuffardi/Godot-Touch-Input-Manager).
+Custom input event type for a [single finger tap](https://github.com/Federico-Ciuffardi/Godot-Touch-Input-Manager#supported-gestures).
 
 # Properties
 | Type                                                                         | Name     | Description                                                 |

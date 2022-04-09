@@ -1,6 +1,6 @@
 # Description
 
-Custom input event type for a [single finger drag](#supported-gestures).
+Custom input event type for a [single finger drag](https://github.com/Federico-Ciuffardi/Godot-Touch-Input-Manager#supported-gestures).
 
 # Properties
 | Type                                                                         | Name     | Description                                                                                     |

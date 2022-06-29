@@ -1,10 +1,7 @@
 # Description
 
-This is a custom input event stores the raw state of a gesture, it could be
-useful if you want to do that is not possible with the previous custom input
-events. A RawGesture is included as a parameter in all the non [emulated](#gesture-emulation) gestures.
-It will also be [fed up](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-parse-input-event) to the Godot built in Input Event system as the other 
-custom input events of this asset.
+This is a custom input event that stores the raw state of a gesture, it can be useful if you want to do something that isn't possible with the other custom input events. A RawGesture is included as a property in all the non [emulated](#gesture-emulation) gestures.
+It will also be [fed up](https://docs.godotengine.org/en/stable/classes/class_input.html#class-input-method-parse-input-event) to the Godot built in Input Event system when screen interactions (drag or touch) occur.
 
 ## Inner classes
 
